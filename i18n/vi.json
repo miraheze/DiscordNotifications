@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Bapham123"
+			"Bapham123",
+			"Nvdtn19"
 		]
 	},
 	"discordnotifications-desc": "Gửi thông báo Discord cho các hành động đã chọn đã xảy ra trên trang web MediaWiki của bạn.",
@@ -9,7 +10,7 @@
 	"discordnotifications-groups": "nhóm",
 	"discordnotifications-talk": "thảo luận",
 	"discordnotifications-contribs": "đóng góp",
-	"discordnotifications-centralauth": "Đăng nhập trung ương",
+	"discordnotifications-centralauth": "CentralAuth",
 	"discordnotifications-edit": "sửa đổi",
 	"discordnotifications-delete": "xóa",
 	"discordnotifications-history": "lịch sử",
