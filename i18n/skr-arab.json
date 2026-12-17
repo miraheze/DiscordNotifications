@@ -1,18 +1,44 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"discordnotifications-desc": "تہاݙیاں MediaWiki سائٹاں وچ تھیوݨ آلے چݨے ڳئے عملاں واسطے Discord اطلاعاں بھیڄدا ہے۔",
 	"discordnotifications-block": "پابندی لاؤ",
 	"discordnotifications-groups": "گروپس",
 	"discordnotifications-talk": "ڳالھ مہاڑ",
+	"discordnotifications-contribs": "ونگاراں",
+	"discordnotifications-centralauth": "CentralAuth",
 	"discordnotifications-edit": "تبدیلی کرو",
 	"discordnotifications-delete": "مٹاؤ",
 	"discordnotifications-history": "تاریخچہ",
 	"discordnotifications-diff": "فرق",
 	"discordnotifications-preview": "پیشگی ݙکھالا",
+	"discordnotifications-bytes": "$1 {{PLURAL:$1|بائٹ|بائٹ}}",
+	"discordnotifications-article-saved": "📝 $1 مضمون $3 $2 $4",
+	"discordnotifications-article-saved-minor-edits": "وچ معمولی ترمیم کیتی",
+	"discordnotifications-article-saved-edit": "وچ ترمیم کیتی",
+	"discordnotifications-article-created": "📄 $1 مضمون $2 بݨا ݙتا $3",
 	"discordnotifications-file-namespace": "فائل",
+	"discordnotifications-article-deleted": "❌ $1 مضمون $2 مٹا ݙتا ہے۔ وجہ: $3",
+	"discordnotifications-article-undeleted": "🔄 $1 مضمون $2 بحال کر ݙتا ہے۔ وجہ: $3",
+	"discordnotifications-article-moved": "⬅ $1 مضمون $2 کوں $3 تے منتقل کر ݙتا ہے۔ وجہ: $4",
+	"discordnotifications-article-protected": "🔒 $1 مضمون $3 $2۔ وجہ: $4",
+	"discordnotifications-article-protected-change": "دی حفاظت بدل ݙتی",
+	"discordnotifications-article-protected-remove": "دی حفاظت ہٹا ݙتی",
+	"discordnotifications-new-user": "👥 نواں ورتکار کھاتہ $1 ہݨے بݨایا ڳیا ہے $2",
+	"discordnotifications-new-user-filtered": "👥 نواں ورتکار کھاتہ $1 حالی بݨایا ڳیا $2 ملدا جلدا فلٹر",
+	"discordnotifications-file-uploaded": "📤 $1 فائل <$2|$3> اپ لوڈ کر ݙتی ہے (فارمیٹ: $4، سائز: $5 $6، خلاصہ: $7)",
+	"discordnotifications-block-user": "🚫 $1 $2 کوں روک ݙتے $3 روک ختم: $4۔ $5",
 	"discordnotifications-block-user-reason": "وجہ نال",
-	"discordnotifications-content": "شامل حصے:"
+	"discordnotifications-block-user-list": "ساریاں روکاں دی تندیر",
+	"discordnotifications-summary": "خلاصہ: $1",
+	"discordnotifications-content": "شامل حصے:",
+	"discordnotifications-view-user-rights": "ورتکار حقوق ݙیکھو یا سنبھالو",
+	"discordnotifications-change-user-groups": "%s، %s کیتے ورتکار گروہ وٹائے ہن۔ نویں گروہ: %s",
+	"discordnotifications-change-user-groups-with-old": "$1، $2 کیتے ورتکار گروہ وٹائے ہن۔ پراݨے گروہ: $3۔ نویں گروہ: $4",
+	"discordnotifications-import-complete": "⤵️ مضمون $1 درآمد کر گھدا ڳیا ہے۔",
+	"discordnotifications-moderation-pending": "🔍 $1 $2 واسطے ہک ترمیم [moderation queue]($3) وچ بھیڄ ݙتی ہے۔"
 }
