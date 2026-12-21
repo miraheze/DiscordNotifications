@@ -16,7 +16,7 @@
 	"discordnotifications-history": "تاریخچہ",
 	"discordnotifications-diff": "فرق",
 	"discordnotifications-preview": "پیشگی ݙکھالا",
-	"discordnotifications-bytes": "$1 {{PLURAL:$1|بائٹ|بائٹ}}",
+	"discordnotifications-bytes": "$1 {{PLURAL:$1|بائٹ}}",
 	"discordnotifications-article-saved": "📝 $1 مضمون $3 $2 $4",
 	"discordnotifications-article-saved-minor-edits": "وچ معمولی ترمیم کیتی",
 	"discordnotifications-article-saved-edit": "وچ ترمیم کیتی",
